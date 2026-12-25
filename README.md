@@ -5,10 +5,10 @@ A WordPress-backed PSR-16 `CacheInterface` implementation with two interchangeab
 [![Latest Stable Version](https://poser.pugx.org/pinkcrab/wp-psr16-cache/v)](https://packagist.org/packages/pinkcrab/wp-psr16-cache) [![Total Downloads](https://poser.pugx.org/pinkcrab/wp-psr16-cache/downloads)](https://packagist.org/packages/pinkcrab/wp-psr16-cache) [![Latest Unstable Version](https://poser.pugx.org/pinkcrab/wp-psr16-cache/v/unstable)](https://packagist.org/packages/pinkcrab/wp-psr16-cache) [![License](https://poser.pugx.org/pinkcrab/wp-psr16-cache/license)](https://packagist.org/packages/pinkcrab/wp-psr16-cache) [![PHP Version Require](https://poser.pugx.org/pinkcrab/wp-psr16-cache/require/php)](https://packagist.org/packages/pinkcrab/wp-psr16-cache)
 ![GitHub contributors](https://img.shields.io/github/contributors/Pink-Crab/WP_PSR16_Cache?label=Contributors)
 ![GitHub issues](https://img.shields.io/github/issues-raw/Pink-Crab/WP_PSR16_Cache)
-[![WP 6.6 [PHP8.0-8.4] Tests](https://github.com/Pink-Crab/WP_PSR16_Cache/actions/workflows/WP_6_6.yaml/badge.svg)](https://github.com/Pink-Crab/WP_PSR16_Cache/actions/workflows/WP_6_6.yaml)
-[![WP 6.7 [PHP8.0-8.4] Tests](https://github.com/Pink-Crab/WP_PSR16_Cache/actions/workflows/WP_6_7.yaml/badge.svg)](https://github.com/Pink-Crab/WP_PSR16_Cache/actions/workflows/WP_6_7.yaml)
-[![WP 6.8 [PHP8.0-8.4] Tests](https://github.com/Pink-Crab/WP_PSR16_Cache/actions/workflows/WP_6_8.yaml/badge.svg)](https://github.com/Pink-Crab/WP_PSR16_Cache/actions/workflows/WP_6_8.yaml)
-[![WP 6.9 [PHP8.0-8.4] Tests](https://github.com/Pink-Crab/WP_PSR16_Cache/actions/workflows/WP_6_9.yaml/badge.svg)](https://github.com/Pink-Crab/WP_PSR16_Cache/actions/workflows/WP_6_9.yaml)
+[![WP 6.9 [PHP8.2-8.4] Tests](https://github.com/Pink-Crab/WP_PSR16_Cache/actions/workflows/WP_6_9.yaml/badge.svg)](https://github.com/Pink-Crab/WP_PSR16_Cache/actions/workflows/WP_6_9.yaml)
+[![WP 7.0 [PHP8.2-8.4] Tests](https://github.com/Pink-Crab/WP_PSR16_Cache/actions/workflows/WP_7_0.yaml/badge.svg)](https://github.com/Pink-Crab/WP_PSR16_Cache/actions/workflows/WP_7_0.yaml)
+[![WP 7.1 [PHP8.2-8.4] Tests](https://github.com/Pink-Crab/WP_PSR16_Cache/actions/workflows/WP_7_1.yaml/badge.svg)](https://github.com/Pink-Crab/WP_PSR16_Cache/actions/workflows/WP_7_1.yaml)
+[![WP 7.2 [PHP8.2-8.4] Tests](https://github.com/Pink-Crab/WP_PSR16_Cache/actions/workflows/WP_7_2.yaml/badge.svg)](https://github.com/Pink-Crab/WP_PSR16_Cache/actions/workflows/WP_7_2.yaml)
 [![codecov](https://codecov.io/gh/Pink-Crab/WP_PSR16_Cache/graph/badge.svg?token=DZOCZVPKBN)](https://codecov.io/gh/Pink-Crab/WP_PSR16_Cache)
 [![Scrutinizer Code Quality](https://scrutinizer-ci.com/g/Pink-Crab/WP_PSR16_Cache/badges/quality-score.png?b=master)](https://scrutinizer-ci.com/g/Pink-Crab/WP_PSR16_Cache/?branch=master)
 
@@ -19,8 +19,8 @@ A WordPress-backed PSR-16 `CacheInterface` implementation with two interchangeab
 Requires Composer and WordPress.
 
 > **TESTED AGAINST**
-> * PHP 8.0, 8.1, 8.2, 8.3 & 8.4
-> * WP 6.6, 6.7, 6.8 & 6.9
+> * PHP 8.2, 8.3 & 8.4
+> * WP 6.9, 7.0, 7.1 & 7.2
 > * MySQL 8.4
 
 ## Installation
@@ -136,6 +136,7 @@ $value = get_transient( 'my_other_key' );
 ***********************************************
 
 ## Changelog
+* 2.1.1 - Minimum PHP version is now 8.2. Tested against WP 6.9, 7.0, 7.1 & 7.2.
 * 2.1.0 - Drop PHP 7.x, require PHP 8.0+. Bump dev deps: phpstan 2.x, phpstan-wordpress 2.x, phpunit 9.x, WP 6.6-6.9 test matrix. Replace the `php.yaml` workflow with WP_6_6 / WP_6_7 / WP_6_8 / WP_6_9 actions (`mysql:8.4`). Add `.scrutinizer.yml`. Force `FS_METHOD=direct` in test config so `File_Cache` consistently gets `WP_Filesystem_Direct` under PHP 8.x. Expand `@param` / `@return` docblocks across the source tree. No public API changes.
 * 2.0.4 - Updated dev dependencies and added scrutinizer to CI
 * 2.0.3 - Fixed missing wp filesystem include
